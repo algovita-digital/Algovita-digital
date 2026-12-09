@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Plus, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import { site } from "@/data/site";
 import Button from "./Button";
@@ -55,7 +55,7 @@ export default function Header() {
             aria-label={open ? "Close menu" : "Open menu"}
             className="grid size-11 place-items-center rounded-pill border border-carbon bg-paper-white md:hidden"
           >
-            {open ? <X className="size-5" strokeWidth={2.5} /> : <Plus className="size-5" strokeWidth={2.5} />}
+            {open ? <X className="size-5" strokeWidth={2.5} /> : <Menu className="size-5" strokeWidth={2.5} />}
           </button>
         </div>
       </div>

@@ -1,7 +1,7 @@
-import { ArrowUpRight, Mail, MessageCircle, Send } from "lucide-react";
+import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
 import { site } from "@/data/site";
 import Section from "./Section";
-import Sticker from "./Sticker";
+import SectionIcon from "./SectionIcon";
 import Button from "./Button";
 import Reveal from "./Reveal";
 
@@ -10,14 +10,12 @@ export default function Contact() {
     <Section
       id="contact"
       className="bg-paper-white"
-      ribbon="b"
-      ribbonClassName="inset-x-0 top-0 h-[100%] w-full max-sm:top-59 max-sm:h-76"
     >
-      <Sticker icon={Send} accent="violet" size="lg" className="motion-float right-5 top-5 hidden rotate-12 md:grid" />
-      <Sticker icon={MessageCircle} accent="mint" size="md" className="motion-float right-[22%] top-[18%] hidden -rotate-6 lg:grid" />
-
-      <Reveal as="h2" className="display-type font-lateral text-[clamp(2.5rem,12vw,11rem)]">
-        Let&apos;s talk
+      <Reveal className="flex items-start justify-between gap-4 md:gap-8">
+        <h2 className="display-type font-lateral text-[clamp(2.25rem,5vw,9rem)]">
+          Let&apos;s talk
+        </h2>
+        <SectionIcon icon={MessageCircle} />
       </Reveal>
 
       <div className="motion-stagger mt-16 grid gap-10 lg:mt-24 lg:grid-cols-[1.1fr_1fr] lg:gap-8">

@@ -1,8 +1,7 @@
-import { ArrowUpRight, Check, Code2, Sparkles, Workflow } from "lucide-react";
+import { ArrowUpRight, Check, Code2, Workflow } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Section from "./Section";
 import SectionHeading from "./SectionHeading";
-import Sticker from "./Sticker";
 import Button from "./Button";
 import Reveal from "./Reveal";
 
@@ -73,15 +72,11 @@ export default function Services() {
     <Section
       id="services"
       className="bg-concrete-gray"
-      ribbon="c"
-      ribbonClassName="inset-x-0 top-0 h-[70%] w-full max-sm:top-[8%] max-sm:h-90"
     >
-      <Sticker icon={Check} accent="mint" size="sm" className="motion-float left-3 top-4 hidden -rotate-12 md:grid" />
-      <Sticker icon={Sparkles} accent="violet" size="sm" className="motion-float right-5 top-10 hidden rotate-[10deg] md:grid" />
-
       <SectionHeading
         title="Services"
-        tagline="Two focused services, built to help local businesses and startups grow online."
+        tagline="Web development and AI automation for businesses and startups in Kerala and worldwide."
+        icon={Workflow}
       />
 
       <div className="motion-stagger mt-20 grid gap-6 md:mt-28 lg:grid-cols-2 lg:gap-8">

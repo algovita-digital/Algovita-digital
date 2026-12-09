@@ -12,34 +12,37 @@ export type Project = {
   image?: string;
 };
 
-/**
- * Placeholder projects. Replace these with real work (e.g. ZingHub) or add more
- * objects — the Portfolio section renders whatever is in this array.
- */
+/** The Portfolio section renders the projects in this array. */
 export const projects: Project[] = [
   {
-    id: "algovita-learn",
-    title: "Algovita Learn",
-    category: "EdTech & Full-Stack Web App",
+    id: "devocion",
+    title: "Devoción",
+    category: "Specialty Coffee & E-commerce",
     description:
-      "A full-stack learning platform built with Next.js, Tailwind CSS, MongoDB, and Razorpay.",
-    tags: ["Next.js", "Tailwind CSS", "MongoDB", "Razorpay"],
-    href: "https://algovita-learn.vercel.app/",
-    accent: "blue",
-    mark: "L",
-    image: "/algovita-learn.svg",
+      "Devoción is a specialty coffee brand sourcing Colombian coffee directly from independent farms and roasting fresh in Brooklyn. Its online store offers coffees, subscriptions, and café experiences.",
+    tags: ["MongoDB", "Express.js", "React", "Node.js", "Tailwind CSS"],
+    href: "https://www.devocion.com/",
+    accent: "ember",
+    mark: "D",
+    image: "/devocion-home-hero.png",
   },
   {
-    id: "ZingHub-kerala",
-    title: "ZingHub-Kerala",
-    category: "E-commerce & Startup Directory",
+    id: "stagmenfashion",
+    title: "Stagmenfashion",
+    category: "Men's Fashion & E-commerce",
     description:
-      "ZingHub is a full-stack e-commerce and dropshipping platform featuring automated Cloudinary AI image background removal and secure Razorpay payment integration.",
-    tags: ["React", "Tailwind CSS", "TypeScript","MongoDB","Razorpay", "Responsive UI"],
-    href: "https://zinghub-kerala.vercel.app/",
-    accent: "lavender",
-    mark: "C",
-    image: "/zinghub-hero-rounded-v2.svg",
+      "Stagmenfashion is a Kerala-based online and retail men's fashion label specializing in contemporary streetwear and everyday essentials. Founded in 2017, the brand creates in-house tailored apparel using heavyweight, pre-shrunk fabrics.",
+    tags: [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "Tailwind CSS",
+    ],
+    href: "https://stagmenfashion.com/",
+    accent: "white",
+    mark: "S",
+    image: "/stagmenfashion-preview.png",
   },
   {
     id: "ttp-crm",
